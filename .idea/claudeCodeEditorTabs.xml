@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeEditorTabs">
+    <option name="activeSessionId" value="d346d879-c40c-4c0c-bfff-5e1950c2216b" />
+    <option name="openSessionIds">
+      <list>
+        <option value="dd5d09d3-a288-4040-af68-aa8fe98f838f" />
+        <option value="d346d879-c40c-4c0c-bfff-5e1950c2216b" />
+      </list>
+    </option>
+    <option name="sessionPaths">
+      <map>
+        <entry key="d346d879-c40c-4c0c-bfff-5e1950c2216b" value="/sessions/d3c25016-3542-4c8a-86f2-7ce8fd73b20b" />
+        <entry key="dd5d09d3-a288-4040-af68-aa8fe98f838f" value="/sessions/1ebb9e15-954f-4c8c-a093-6908c2382127" />
+      </map>
+    </option>
+    <option name="sessionTitles">
+      <map>
+        <entry key="d346d879-c40c-4c0c-bfff-5e1950c2216b" value="read the README.md file, then check the code to se" />
+        <entry key="dd5d09d3-a288-4040-af68-aa8fe98f838f" value="look at the README.md file and then analyse the pr" />
+      </map>
+    </option>
+  </component>
+</project>
